@@ -1,0 +1,35 @@
+name: f7_sinhvien
+description: "Lab F7 - Ghi chú CRUD với sqflite và shared_preferences"
+publish_to: 'none'
+ 
+# version: <hiển thị cho người dùng>+<versionCode của Android>
+# Số sau dấu + phải TĂNG mỗi lần nộp bản mới.
+version: 1.0.0+1
+ 
+environment:
+  sdk: ^3.9.0
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+ 
+  # CSDL SQLite cho Flutter. Trên Android/iOS dùng SQLite của hệ điều hành.
+  sqflite: ^2.4.1
+ 
+  # Chỉ để ghép đường dẫn cho đúng trên mọi hệ điều hành.
+  # KHÔNG tự nối chuỗi bằng dấu "/" — Windows dùng "\".
+  path: ^1.9.0
+ 
+  # Lưu thiết lập nhỏ: kiểu sắp xếp, chế độ tối. Tương đương
+  # SharedPreferences của Android.
+  shared_preferences: ^2.3.3
+ 
+  cupertino_icons: ^1.0.8
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+ 
+flutter:
+  uses-material-design: true
